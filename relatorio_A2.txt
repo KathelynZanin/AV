@@ -1,0 +1,24 @@
+========== RELATÓRIO FINAL ==========
+
+DADOS DA AERONAVE
+Código: A2
+Modelo: Airbus A320
+Tipo: MILITAR
+Capacidade: 5
+Alcance: 1500
+Cliente: Akaer
+Data de entrega: 09/04/2026
+
+PEÇAS UTILIZADAS
+- asa | Tipo: NACIONAL | Status: EM_TRANSPORTE
+
+ETAPAS DE PRODUÇÃO
+- Pintura
+  Prazo: 30/05/2026
+  Status: EM_ANDAMENTO
+  Responsáveis: Desconhecido
+
+TESTES REALIZADOS
+Nenhum teste registrado
+
+=====================================

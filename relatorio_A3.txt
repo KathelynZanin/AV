@@ -1,0 +1,21 @@
+========== RELATÓRIO FINAL ==========
+
+DADOS DA AERONAVE
+Código: A3
+Modelo: Embraer E195
+Tipo: COMERCIAL
+Capacidade: 6
+Alcance: 200
+Cliente: Akaer
+Data de entrega: 09/04/2026
+
+PEÇAS UTILIZADAS
+Nenhuma peça cadastrada
+
+ETAPAS DE PRODUÇÃO
+Nenhuma etapa cadastrada
+
+TESTES REALIZADOS
+Nenhum teste registrado
+
+=====================================

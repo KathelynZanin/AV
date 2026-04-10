@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "nome": "ADMINISTRADOR",
+    "usuario": "admin",
+    "senha": "123",
+    "nivel": "ADMINISTRADOR",
+    "telefone": "11999999999",
+    "endereco": "Empresa"
+  },
+  {
+    "id": 2,
+    "nome": "ENGENHEIRO",
+    "usuario": "eng",
+    "senha": "123",
+    "nivel": "ENGENHEIRO",
+    "telefone": "122232232",
+    "endereco": "SJC"
+  },
+  {
+    "id": 3,
+    "nome": "OPERADOR",
+    "usuario": "user",
+    "senha": "123",
+    "nivel": "OPERADOR",
+    "telefone": "122329302",
+    "endereco": "SP"
+  },
+  {
+    "id": 5,
+    "nome": "Marcio",
+    "usuario": "marcio",
+    "senha": "123",
+    "nivel": "ENGENHEIRO",
+    "telefone": "12121212",
+    "endereco": "galo branco"
+  },
+  {
+    "id": 6,
+    "nome": "kathelyn",
+    "usuario": "katy",
+    "senha": "123",
+    "nivel": "ENGENHEIRO",
+    "telefone": "3121213213",
+    "endereco": "colonial"
+  },
+  {
+    "id": 7,
+    "nome": "EasterEgg",
+    "usuario": "easteregg",
+    "senha": "123",
+    "nivel": "ADMINISTRADOR",
+    "telefone": "311313",
+    "endereco": "galo branco"
+  }
+]

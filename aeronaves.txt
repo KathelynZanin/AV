@@ -1,0 +1,140 @@
+[
+  {
+    "codigo": "A1",
+    "modelo": "Boeing 737",
+    "cliente": "AKAER",
+    "capacidade": 4,
+    "alcance": 1500,
+    "tipo": "COMERCIAL",
+    "pecas": [
+      {
+        "nome": "elice",
+        "tipo": "NACIONAL",
+        "fornecedor": "AKAER",
+        "status": "PRONTA"
+      }
+    ],
+    "etapas": [
+      {
+        "nome": "Montagem das asas",
+        "prazo": "20/05/2026",
+        "status": "CONCLUIDA",
+        "responsaveis": [
+          "marcio"
+        ]
+      },
+      {
+        "nome": "Pintura",
+        "prazo": "30/04/2026",
+        "status": "CONCLUIDA",
+        "responsaveis": [
+          {
+            "id": 3,
+            "nome": "OPERADOR",
+            "usuario": "user",
+            "senha": "123",
+            "nivel": "OPERADOR",
+            "telefone": "122329302",
+            "endereco": "SP"
+          }
+        ]
+      },
+      {
+        "nome": "polimento",
+        "prazo": "10/05/2026",
+        "status": "EM_ANDAMENTO",
+        "responsaveis": [
+          3
+        ]
+      },
+      {
+        "nome": "limpeza",
+        "prazo": "10/05/2026",
+        "status": "PENDENTE",
+        "responsaveis": []
+      },
+      {
+        "nome": "limpeza",
+        "prazo": "20/05/2026",
+        "status": "PENDENTE",
+        "responsaveis": []
+      },
+      {
+        "nome": "Pintura",
+        "prazo": "30/05/2026",
+        "status": "PENDENTE",
+        "responsaveis": []
+      }
+    ],
+    "testes": [
+      {
+        "tipo": "ELÉTRICO",
+        "resultado": "APROVADO"
+      }
+    ]
+  },
+  {
+    "codigo": "A2",
+    "modelo": "Airbus A320",
+    "cliente": "Akaer",
+    "capacidade": 5,
+    "alcance": 1500,
+    "tipo": "MILITAR",
+    "pecas": [
+      {
+        "nome": "asa",
+        "tipo": "NACIONAL",
+        "fornecedor": "akaer",
+        "status": "EM_TRANSPORTE"
+      },
+      {
+        "nome": "motor",
+        "tipo": "NACIONAL",
+        "fornecedor": "AKAER",
+        "status": "EM_PRODUCAO"
+      }
+    ],
+    "etapas": [
+      {
+        "nome": "Pintura",
+        "prazo": "30/05/2026",
+        "status": "EM_ANDAMENTO",
+        "responsaveis": [
+          "Marcio"
+        ]
+      }
+    ],
+    "testes": [
+      {
+        "tipo": "ELÉTRICO",
+        "resultado": "REPROVADO"
+      },
+      {
+        "tipo": "AERODINÂMICO",
+        "resultado": "APROVADO"
+      }
+    ]
+  },
+  {
+    "codigo": "A3",
+    "modelo": "Embraer E195",
+    "cliente": "Akaer",
+    "capacidade": 6,
+    "alcance": 200,
+    "tipo": "COMERCIAL",
+    "pecas": [],
+    "etapas": [],
+    "testes": []
+  },
+  {
+    "codigo": "A4",
+    "modelo": "F-16",
+    "cliente": "AKAER",
+    "capacidade": 4,
+    "alcance": 2323,
+    "tipo": "MILITAR",
+    "pecas": [],
+    "etapas": [],
+    "testes": []
+  }
+]

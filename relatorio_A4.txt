@@ -1,0 +1,21 @@
+========== RELATÓRIO FINAL ==========
+
+DADOS DA AERONAVE
+Código: A4
+Modelo: F-16
+Tipo: MILITAR
+Capacidade: 4
+Alcance: 2323
+Cliente: AKAER
+Data de entrega: 09/04/2026
+
+PEÇAS UTILIZADAS
+Nenhuma peça cadastrada
+
+ETAPAS DE PRODUÇÃO
+Nenhuma etapa cadastrada
+
+TESTES REALIZADOS
+Nenhum teste registrado
+
+=====================================
